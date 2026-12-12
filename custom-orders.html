@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Custom Orders | The Cozy Cake Co.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+
+        <div class="announcement-track">
+
+            <div class="announcement-content">
+                WELCOME TO THE COZY CAKE CO. ♡ NOW ACCEPTING ORDERS ♡ FRESHLY BAKED ♡
+            </div>
+
+            <div class="announcement-content" aria-hidden="true">
+                WELCOME TO THE COZY CAKE CO. ♡ NOW ACCEPTING ORDERS ♡ FRESHLY BAKED ♡
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            THE COZY<br>
+            CAKE CO.
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="custom-orders.html" class="active">Custom Orders</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <a href="wishlist.html" class="nav-icon" aria-label="Wishlist">
+
+                <svg viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round">
+
+                    <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/>
+
+                </svg>
+
+                <span class="wishlist-count">0</span>
+
+            </a>
+
+            <a href="cart.html" class="nav-icon" aria-label="Shopping bag">
+
+                <svg viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round">
+
+                    <path d="M5 8h14l1 13H4L5 8Z"/>
+                    <path d="M9 9V6a3 3 0 0 1 6 0v3"/>
+
+                </svg>
+
+                <span class="cart-count">0</span>
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- CUSTOM ORDERS INTRO -->
+
+    <main class="custom-orders-page">
+
+        <section class="custom-orders-hero">
+
+            <p class="category-eyebrow">
+                MADE ESPECIALLY FOR YOU
+            </p>
+
+            <h1>Let's Create Something Sweet.</h1>
+
+            <p>
+                From personalised birthday cakes to beautifully decorated brownies,
+                tell us what you're dreaming of and we'll help bring it to life.
+            </p>
+
+        </section>
+
+
+        <!-- CUSTOM ORDER FORM -->
+
+        <section class="custom-order-section">
+
+            <div class="custom-order-heading">
+
+                <h2>Tell Us About Your Order</h2>
+
+                <p>
+                    Share a few details so we can understand what you have in mind.
+                </p>
+
+            </div>
+
+
+            <form id="customOrderForm" class="custom-order-form">
+
+                <div class="form-group">
+
+                    <label for="customerName">
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customerName"
+                        name="customerName"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customerContact">
+                        WhatsApp Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="customerContact"
+                        name="customerContact"
+                        placeholder="e.g. 082 123 4567"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="orderType">
+                        What Would You Like?
+                    </label>
+
+                    <select
+                        id="orderType"
+                        name="orderType"
+                        required
+                    >
+
+                        <option value="">Choose an order type</option>
+
+                        <option value="Custom Cake">Custom Cake</option>
+                        <option value="Custom Brownies">Custom Brownies</option>
+                        <option value="Cupcakes">Cupcakes</option>
+                        <option value="Cookies">Cookies</option>
+                        <option value="Dessert Bouquet">Dessert Bouquet</option>
+                        <option value="Other">Something Else</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="eventDate">
+                        When Do You Need It?
+                    </label>
+
+                    <input
+                        type="date"
+                        id="eventDate"
+                        name="eventDate"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="budget">
+                        Approximate Budget
+                    </label>
+
+                    <select
+                        id="budget"
+                        name="budget"
+                    >
+
+                        <option value="">Select your budget</option>
+                        <option value="Under R200">Under R200</option>
+                        <option value="R200 - R400">R200 - R400</option>
+                        <option value="R400 - R600">R400 - R600</option>
+                        <option value="R600 - R1000">R600 - R1000</option>
+                        <option value="R1000+">R1000+</option>
+                        <option value="Not sure yet">Not sure yet</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="orderDetails">
+                        Tell Us More About Your Idea
+                    </label>
+
+                    <textarea
+                        id="orderDetails"
+                        name="orderDetails"
+                        rows="6"
+                        placeholder="Colours, flavours, theme, size, decorations or any special message..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="custom-order-submit"
+                >
+                    Send Enquiry via WhatsApp
+                </button>
+
+                <p class="form-note">
+                    Your enquiry will open in WhatsApp so you can review and send it.
+                </p>
+
+            </form>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer" id="contact">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>The Cozy Cake Co.</h2>
+                <p>Sweet moments, freshly baked.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="custom-orders.html">Custom Orders</a>
+                <a href="wishlist.html">Wishlist</a>
+                <a href="cart.html">Shopping Bag</a>
+            </div>
+
+            <div class="footer-contact">
+                <p>Have a question?</p>
+                <a href="https://wa.me/27845810500">
+                    Chat with us on WhatsApp
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 The Cozy Cake Co. All rights reserved.
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

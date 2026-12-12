@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Wishlist | The Cozy Cake Co.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+
+        <div class="announcement-track">
+
+            <div class="announcement-content">
+                WELCOME TO THE COZY CAKE CO. ♡ NOW ACCEPTING ORDERS ♡ FRESHLY BAKED ♡
+            </div>
+
+            <div class="announcement-content" aria-hidden="true">
+                WELCOME TO THE COZY CAKE CO. ♡ NOW ACCEPTING ORDERS ♡ FRESHLY BAKED ♡
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            THE COZY<br>
+            CAKE CO.
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="custom-orders.html">Custom Orders</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <a href="wishlist.html" class="nav-icon active" aria-label="Wishlist">
+
+                <svg viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round">
+
+                    <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/>
+
+                </svg>
+
+                <span class="wishlist-count">0</span>
+
+            </a>
+
+            <a href="cart.html" class="nav-icon" aria-label="Shopping bag">
+
+                <svg viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round">
+
+                    <path d="M5 8h14l1 13H4L5 8Z"/>
+                    <path d="M9 9V6a3 3 0 0 1 6 0v3"/>
+
+                </svg>
+
+                <span class="cart-count">0</span>
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- WISHLIST -->
+
+    <main class="wishlist-page">
+
+        <section class="wishlist-header">
+
+            <p class="category-eyebrow">
+                SAVED WITH LOVE
+            </p>
+
+            <h1>My Wishlist</h1>
+
+            <p>
+                All the sweet things you've fallen in love with.
+            </p>
+
+        </section>
+
+
+        <!-- SAVED PRODUCTS -->
+
+        <section class="wishlist-content">
+
+            <div
+                class="product-grid"
+                id="wishlistGrid">
+
+                <!-- Saved products will be loaded here -->
+
+            </div>
+
+
+            <!-- EMPTY WISHLIST -->
+
+            <div class="empty-wishlist" id="emptyWishlist" hidden>
+
+                <div class="empty-wishlist-icon">
+                    ♡
+                </div>
+
+                <h2>Nothing saved just yet</h2>
+
+                <p>
+                    When something catches your eye, save it here for later.
+                </p>
+
+                <a href="shop.html">
+                    Discover Our Collection
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CUSTOM ORDER CTA -->
+
+        <section class="category-custom-cta">
+
+            <p class="category-eyebrow">
+                MADE ESPECIALLY FOR YOU
+            </p>
+
+            <h2>Have Something Special in Mind?</h2>
+
+            <p>
+                We would love to help bring your sweet ideas to life.
+            </p>
+
+            <a href="custom-orders.html">
+                Enquire About Custom Orders
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer" id="contact">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>The Cozy Cake Co.</h2>
+                <p>Sweet moments, freshly baked.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="custom-orders.html">Custom Orders</a>
+                <a href="wishlist.html">Wishlist</a>
+                <a href="cart.html">Shopping Bag</a>
+            </div>
+
+            <div class="footer-contact">
+                <p>Have a question?</p>
+                <a href="https://wa.me/27845810500">
+                    Chat with us on WhatsApp
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 The Cozy Cake Co. All rights reserved.
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

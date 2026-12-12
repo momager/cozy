@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product | Cozy Cake Shop</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+        Freshly baked with love
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-main">Cozy</span>
+            <span class="logo-sub">CAKE SHOP</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="custom-orders.html">Custom Orders</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <div class="nav-icons">
+
+            <a href="wishlist.html" class="nav-icon" aria-label="Wishlist">
+                ♡
+                <span class="wishlist-count">0</span>
+            </a>
+
+            <a href="cart.html" class="nav-icon" aria-label="Shopping cart">
+                ♧
+                <span class="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- PRODUCT PAGE -->
+
+    <main class="product-page">
+
+        <a href="shop.html" class="back-to-shop">
+            ← Back to Shop
+        </a>
+
+
+        <section class="product-detail">
+
+            <!-- PRODUCT IMAGE -->
+
+            <div class="product-image-container">
+
+                <img
+                    id="productImage"
+                    src="images/carousel1.png"
+                    alt="Cozy Cake Shop product"
+                >
+
+            </div>
+
+
+            <!-- PRODUCT INFORMATION -->
+
+            <div class="product-information">
+
+                <p class="product-eyebrow" id="productCategory">
+                    OUR COLLECTION
+                </p>
+
+                <h1 id="productName">
+                    Discover Something Delicious
+                </h1>
+
+                <p class="product-price" id="productPrice">
+                    R0.00
+                </p>
+
+                <p class="product-description" id="productDescription">
+                    Freshly made with love, just for you.
+                </p>
+
+
+                <!-- PRODUCT OPTIONS -->
+
+                <div class="product-options" id="productOptions">
+
+                    <!-- Optional product choices will be loaded here -->
+
+                </div>
+
+
+                <!-- QUANTITY -->
+
+                <div class="quantity-container">
+
+                    <label for="productQuantity">
+                        Quantity
+                    </label>
+
+                    <div class="quantity-control">
+
+                        <button type="button" id="quantityMinus">
+                            −
+                        </button>
+
+                        <input
+                            type="number"
+                            id="productQuantity"
+                            value="1"
+                            min="1"
+                            max="99"
+                        >
+
+                        <button type="button" id="quantityPlus">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ACTION BUTTONS -->
+
+                <div class="product-actions">
+
+                    <button
+                        type="button"
+                        id="addToCartButton"
+                        class="add-to-cart-button"
+                    >
+                        Add to Shopping Bag
+                    </button>
+
+                    <button
+                        type="button"
+                        id="addToWishlistButton"
+                        class="add-to-wishlist-button"
+                    >
+                        ♡ Add to Wishlist
+                    </button>
+
+                </div>
+
+
+                <p class="product-note">
+                    Made with care. Packed with love.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCT DETAILS -->
+
+        <section class="product-extra-details">
+
+            <h2>A Little More About It</h2>
+
+            <p id="productExtraDescription">
+                Every Cozy Cake Shop creation is prepared with attention to detail.
+            </p>
+
+        </section>
+
+
+        <!-- CUSTOM ORDER CTA -->
+
+        <section class="category-custom-cta">
+
+            <p class="category-eyebrow">
+                SOMETHING SPECIAL?
+            </p>
+
+            <h2>Looking for Something Custom?</h2>
+
+            <p>
+                Tell us your ideas and let us create something made just for you.
+            </p>
+
+            <a href="custom-orders.html">
+                Enquire About Custom Orders
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer" id="contact">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>Cozy Cake Shop</h2>
+                <p>Sweet moments, freshly baked.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="custom-orders.html">Custom Orders</a>
+                <a href="wishlist.html">Wishlist</a>
+                <a href="cart.html">Shopping Bag</a>
+            </div>
+
+            <div class="footer-contact">
+                <p>Have a question?</p>
+                <a href="https://wa.me/27845810500">
+                    Chat with us on WhatsApp
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Cozy Cake Shop. All rights reserved.
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Bag | Cozy Cake Shop</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+<div class="announcement-bar">
+    <div class="announcement-track">
+
+        <div class="announcement-content">
+            WELCOME TO THE COZY CAKE CO. ♡ NOW ACCEPTING ORDERS ♡ FRESHLY BAKED ♡
+        </div>
+
+        <div class="announcement-content" aria-hidden="true">
+            WELCOME TO THE COZY CAKE CO. ♡ NOW ACCEPTING ORDERS ♡ FRESHLY BAKED ♡
+        </div>
+
+    </div>
+</div>
+
+    <!-- NAVIGATION -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        THE COZY<br>
+        CAKE CO.
+    </a>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="custom-orders.html">Custom Orders</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+
+        <a href="wishlist.html" class="nav-icon" aria-label="Wishlist">
+
+            <svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round">
+
+                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/>
+
+            </svg>
+
+            <span class="wishlist-count">0</span>
+        </a>
+
+        <a href="cart.html" class="nav-icon active" aria-label="Shopping bag">
+
+            <svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round">
+
+                <path d="M5 8h14l1 13H4L5 8Z"/>
+                <path d="M9 9V6a3 3 0 0 1 6 0v3"/>
+
+            </svg>
+
+            <span class="cart-count">0</span>
+        </a>
+
+    </div>
+
+</header>
+
+
+    <!-- SHOPPING BAG -->
+
+    <main class="cart-page">
+
+        <section class="cart-header">
+
+            <p class="category-eyebrow">
+                YOUR LITTLE COLLECTION
+            </p>
+
+            <h1>Shopping Bag</h1>
+
+            <p>
+                Your favourite treats, gathered in one place.
+            </p>
+
+        </section>
+
+
+        <section class="cart-layout">
+
+            <!-- CART ITEMS -->
+
+            <div class="cart-items-section">
+
+                <div class="cart-items" id="cartItems">
+
+                    <!-- Cart products will be loaded here -->
+
+                </div>
+
+
+                <!-- EMPTY CART -->
+
+                <div class="empty-cart" id="emptyCart" hidden>
+
+                    <div class="empty-cart-icon">
+                        ♡
+                    </div>
+
+                    <h2>Your bag is feeling a little empty</h2>
+
+                    <p>
+                        There are plenty of sweet things waiting to be discovered.
+                    </p>
+
+                    <a href="shop.html">
+                        Explore Our Shop
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ORDER SUMMARY -->
+
+            <aside class="cart-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">R0.00</span>
+                </div>
+
+                <div class="summary-line">
+                    <span>Delivery</span>
+                    <span id="cartDelivery">To be confirmed</span>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span id="cartTotal">R0.00</span>
+                </div>
+
+                <p class="delivery-note">
+                    Delivery arrangements and costs will be confirmed with you on WhatsApp.
+                </p>
+
+                <button
+                    type="button"
+                    id="whatsappCheckout"
+                    class="checkout-button"
+                >
+                    Checkout via WhatsApp
+                </button>
+
+                <a href="shop.html" class="continue-shopping">
+                    Continue Shopping
+                </a>
+
+            </aside>
+
+        </section>
+
+
+        <!-- REASSURANCE -->
+
+        <section class="cart-bottom-message">
+
+            <h2>A little sweetness goes a long way.</h2>
+
+            <p>
+                Every order is prepared with love by Cozy Cake Shop.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer" id="contact">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>Cozy Cake Shop</h2>
+                <p>Sweet moments, freshly baked.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="custom-orders.html">Custom Orders</a>
+                <a href="wishlist.html">Wishlist</a>
+                <a href="cart.html">Shopping Bag</a>
+            </div>
+
+            <div class="footer-contact">
+                <p>Have a question?</p>
+                <a href="https://wa.me/27845810500">
+                    Chat with us on WhatsApp
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Cozy Cake Shop. All rights reserved.
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
